@@ -1,7 +1,7 @@
 Welcome to the parse-cl-exs wiki!
 
 * Overview of the project
-~/* TODO */
+~/* TODO */~
 
 * Structure of the repository
 The main part of this repository are:
