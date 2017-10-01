@@ -1,0 +1,15 @@
+Welcome to the parse-cl-exs wiki!
+
+* Overview of the project
+~/* TODO */
+
+* Structure of the repository
+The main part of this repository are:
+ * the description of the data types
+ * macros and functions that read grammars
+ * the lexer
+ * different parsers
+ * things to do with AST: code generation, interpreters...
+
+Each part should contain tests and examples, both test-like (like in the books) and real-world-like (like in the programming languages).
+
